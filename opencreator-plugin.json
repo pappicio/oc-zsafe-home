@@ -7,6 +7,9 @@
   "homepage": "https://github.com/pappicio/oc-zsafe-home",
   "klippy_extras": ["klippy/oc_zsafe_home.py"],
   "klipper_config": "config/zsafe.cfg",
-  "requires": { "models": ["Creator5", "Creator5Pro"] },
+  "requires": {
+    "models": ["Creator5", "Creator5Pro"],
+    "modes": ["soc", "sbc"]
+  },
   "scripts": {"install": "install.sh", "update": "update.sh"}
 }
