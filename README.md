@@ -6,6 +6,11 @@ OpenCreator plugin for the Flashforge Creator 5 / 5 Pro.
 > responsibility for any damage to the printer, the bed, the frame or
 > anything else caused by using it. Be careful, keep an eye on the printer
 > (and a hand near the power switch) the first times you home with it.
+>
+> This plugin is provided "as is", without warranty of any kind, express or implied. Whoever installs or uses it does so entirely at
+> their own risk and under their own full responsibility. To the maximum extent permitted by law, the author accepts no
+> liability of any kind for any damage, loss or injury, direct or indirect, to the printer, to prints, to property, to data or
+> to people, arising from installing it, using it or not being able to use it. By installing it you accept these terms.
 
 ## The problem
 

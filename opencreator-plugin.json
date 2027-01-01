@@ -2,7 +2,7 @@
   "id": "oc-zsafe-home",
   "name": "OC Z Safe Home",
   "version": "1.3.0",
-  "description": "Skips the blind safe_z_home z_hop when the bed was left near the bottom (saved Z >= position_max - z_hop - margin).",
+  "description": "Skips the blind safe_z_home z_hop when the bed was left near the bottom (saved Z >= position_max - z_hop - margin). Provided as is, without any warranty: the author accepts no liability of any kind for any damage. Whoever installs or uses it does so at their own risk and under their own full responsibility.",
   "author": "pappicio",
   "homepage": "https://github.com/pappicio/oc-zsafe-home",
   "klippy_extras": ["klippy/oc_zsafe_home.py"],
